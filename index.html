@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Time Zone</title>
+</head>
+<body>
+  <h1>TimeZone</h1>
+  <h2 id="hd">Your Current Time Zone Location</h2>
+  <div id="afterlocation">
+  </div>
+  <div id="timezone-info">
+    <p><b>Name Of Time Zone:</b> <span id="timezone"></span></p>
+    <p class="latlog"><b>Lat: </b> <span id="lat"></span></p>
+    <p class="latlog"><b>Long:</b> <span id="long"></span></p>
+    <p><b>Offset STD:</b> <span id="offset"></span></p>
+    <p><b>Offset DST:</b> <span id="dst"></span></p>
+    <p><b>Offset DST Seconds: </b><span id="dstSeconds"></span></p>
+    <p><b>Country:</b> <span id="country"></span></p>
+    <p><b>Postcode:</b> <span id="postcode"></span></p>
+    <p><b>City: </b><span id="city"></span></p>
+    <p><b>Street:</b><span id="street"></span></p>
+  </div>
+  <div id="refresh">
+    <button id="refreshbtn">Refresh Location</button>
+  </div>
+  <div id="error"></div>
+  <hr>
+
+ <div id="timezonehead">
+  <h1>Enter Address</h1>
+  <div class="address-timezone">
+    <input placeholder="Address" type="text" id="input">
+  </div>
+    <button id="btn">Submit</button>
+  <div id="address-info" class="address-info"></div>
+</div>
+  <script src="script.js"></script>
+</body>
+</html>
